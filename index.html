@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mon Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name: projects, skills, and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="#">MBATEK WENDY</a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a class="btn" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <h1>Hi, I’m MBATEK WENDY</h1>
+      <p>Front‑end developer crafting clean, accessible web experiences.</p>
+      <a class="btn" href="#work">View my work</a>
+    </section>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <h2>About</h2>
+      <div class="about-grid">
+        <img src="profile.jpg" alt="WhatsApp Image 2025-01-11 à 19.05.04_f76fc3a3.jpg" class="about-photo" />
+        <div>
+          <p>I build fast, responsive websites with a focus on usability and performance.</p>
+          <p>Currently exploring modern CSS, Web Components, and accessibility.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <h2>Selected work</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="stock.jpg" alt="WhatsApp Image 2025-11-17 à 23.02.21_61e20cf3 (1).jpg" />
+          <div class="card-body">
+            <h3>gestion des stocks d'une entreprise</h3>
+            <p>L'application doit permettre de gérer les produits d'une entreprise </p>
+            <a class="link" href="#" target="_blank" rel="noopener">Live site</a>
+            <a class="link" href="#" target="_blank" rel="noopener">Source code</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="bank.jpg" alt="WhatsApp Image 2025-11-16 à 00.42.07_adf48265.jpg" />
+          <div class="card-body">
+            <h3>Gestion des comptes des clients: cas de CCA Bank</h3>
+            <p>L'application permettra aux clients d'effectuer toutes operations, a partir de leur telephone.</p>
+            <a class="link" href="#" target="_blank" rel="noopener">Live site</a>
+            <a class="link" href="#" target="_blank" rel="noopener">Source code</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <ul class="chips">
+        <li class="chip">HTML5</li>
+        <li class="chip">CSS3</li>
+        <li class="chip">JavaScript</li>
+        <li class="chip">Accessibility</li>
+        <li class="chip">Responsive design</li>
+        <li class="chip">Git</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© MBATEK WENDY· Built with HTML & CSS</p>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.querySelector('.nav-menu');
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
